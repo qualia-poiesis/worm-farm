@@ -117,7 +117,7 @@ part:f0 a made:Vermicast , made:Component ;
     rdfs:label "Cast"@en ;
     made:jointKind "fixed" .
 
-part:w0 a made:Worm , made:Component ;
+part:w0 a poiesis:WormSocketRole , made:Component ;
     rdfs:label "Worm"@en ;
     made:jointKind "fixed" .
 
