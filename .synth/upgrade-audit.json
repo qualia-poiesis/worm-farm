@@ -1,7 +1,7 @@
 {
   "slug": "worm-farm",
   "root_kind": "poiesis",
-  "local_path": "C:\\github\\poiesis\\worm-farm",
+  "local_path": "<workspace>\poiesis\\worm-farm",
   "target_github_repo": "https://github.com/qualia-poiesis/worm-farm",
   "family_id": "manufactured_enclosure_extract_organisms",
   "batch_wave": "Wave 3 — Domain-Boundary (DOM-AX-1): Move Living/Cultivar Taxa to Eco-Intent & Strip Baked Organisms from Poiesis",

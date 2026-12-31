@@ -1,6 +1,6 @@
 # Asset Upgrade & Publication Audit — `worm-farm`
 
-- **Local Path:** `C:\github\poiesis\worm-farm`
+- **Local Path:** `<workspace>/poiesis\worm-farm`
 - **Target GitHub Repository:** `https://github.com/qualia-poiesis/worm-farm` (**NOT ON GITHUB**)
 - **Asset Family:** `manufactured_enclosure_extract_organisms`
 - **Assigned Execution Batch:** **Wave 3 — Domain-Boundary (DOM-AX-1): Move Living/Cultivar Taxa to Eco-Intent & Strip Baked Organisms from Poiesis**
@@ -38,7 +38,7 @@
 - **QUDT Physical Units:** `True` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`<workspace>/lod-cloud\lod-q42-ontology-index.jsonld`)
 - **`agrovoc`** (*AGROVOC*, tier `T2_ArchiveOrOboStep`, direct RDF/N3/SHACL, **Colab High-RAM Burst**)
 - **`bioportal-ncbitaxon`** (*NCBI organismal classification*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3, **Colab High-RAM Burst**)
 - **`artxscienceinternational-wikidata`** (*Wikidata entry for Art × Science International*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL)

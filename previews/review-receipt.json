@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 48896,
-    "path": "\\\\?\\C:\\github\\poiesis\\worm-farm\\dist\\worm-farm.10d",
+    "path": "\\/?/<workspace>/poiesis/worm-farm/dist/worm-farm.10d",
     "sha256": "e7f3df32c7965f2e62170db90516f8a146631280dbeec5341c0351618394fa33"
   },
   "textures": {
