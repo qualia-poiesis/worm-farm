@@ -19,7 +19,7 @@
       0.5400000214576721,
       0.06000000238418579
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 3.632284164428711,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 48896,
-    "path": "\\/?/<workspace>/poiesis/worm-farm/dist/worm-farm.10d",
-    "sha256": "e7f3df32c7965f2e62170db90516f8a146631280dbeec5341c0351618394fa33"
+    "bytes": 54912,
+    "path": "\\\\?\\C:\\github\\poiesis\\worm-farm\\dist\\worm-farm.10d",
+    "sha256": "44db18e5eb1b07f9b6962f17ba22a1d9e05b1b987494ef97cd41fa6913cbc3c6"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/worm-farm.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\worm-farm\\dist\\worm-farm.hmc",
+    "hmc_sha256": "2d0eca7f787d733489ac7d2bd01327aba0a4ee7a451422e947672caace95d0cb",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 619764,
+      "bytes": 716757,
       "camera_distance_applied": 3.632284164428711,
       "camera_distance_requested": 3.632284164428711,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "75e90b182a082eee6c4b7833f566ca82acd8f5dcdb9e6af42002be6d7d2809b2",
-      "width": 2048
+      "height": 768,
+      "sha256": "3e0b6bd9a175d13fddf3488428468054065d6cb7ff68ac0e2923cb77f837d962",
+      "width": 768
     },
     {
-      "bytes": 271878,
+      "bytes": 685008,
       "camera_distance_applied": 3.632284164428711,
       "camera_distance_requested": 3.632284164428711,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "0d780f46493851618e10566bbd9952196db65375f4bcbc9d2df0baeef6ab2e4b",
-      "width": 2048
+      "height": 768,
+      "sha256": "8e946d69e5627c9b23303022cc28bf0d0d15c023ca5f5d08b2bda1d2fda0f08f",
+      "width": 768
     },
     {
-      "bytes": 317396,
+      "bytes": 689228,
       "camera_distance_applied": 3.632284164428711,
       "camera_distance_requested": 3.632284164428711,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "c3278138169c20f04cb8dcb96bacd76e4af01ef33e2609665ff498d2ed56f574",
-      "width": 2048
+      "height": 768,
+      "sha256": "82467919bb50a256f50dbcbdb8a6f77d43353efb800d1ef610a69b3a2b1708ce",
+      "width": 768
     }
   ]
 }
