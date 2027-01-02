@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 54912,
-    "path": "\\\\?\\C:\\github\\poiesis\\worm-farm\\dist\\worm-farm.10d",
+    "path": "worm-farm/dist/worm-farm.10d",
     "sha256": "44db18e5eb1b07f9b6962f17ba22a1d9e05b1b987494ef97cd41fa6913cbc3c6"
   },
   "textures": {
     "asset_key": "outputs/worm-farm.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\worm-farm\\dist\\worm-farm.hmc",
+    "hmc_path": "worm-farm/dist/worm-farm.hmc",
     "hmc_sha256": "2d0eca7f787d733489ac7d2bd01327aba0a4ee7a451422e947672caace95d0cb",
     "requested": 0,
     "resident": 0
